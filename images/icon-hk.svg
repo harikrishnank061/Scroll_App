@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="HK monogram">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101726"/>
+      <stop offset="1" stop-color="#10111a"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#50aaff"/>
+      <stop offset="1" stop-color="#1648ed"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="url(#tile)" stroke="url(#edge)" stroke-width="2"/>
+  <path d="M15 18v28M15 32h15M30 18v28M39 18v28M39 32l13-14M39 32l13 14" fill="none" stroke="#eef4ff" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M51 43h2" stroke="#ff7957" stroke-width="3" stroke-linecap="round"/>
+</svg>
